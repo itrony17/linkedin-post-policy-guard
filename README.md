@@ -25,20 +25,13 @@ Download diagram SVG
 🚀 Local Setup & Installation
 
 
-1. Clone the Repository
-
-bash
-git clone https://github.com/your-username/linkedin-post-policy-guard.git
-cd linkedin-post-policy-guard
-Use code with caution.
-
-2. Install Dependencies
+1. Install Dependencies
 
 bash
 pip install -r requirements.txt
 Use code with caution.
 
-3. Run the App
+2. Run the App
 
 bash
 streamlit run app.py
