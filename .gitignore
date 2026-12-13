@@ -1,0 +1,29 @@
+# Streamlit secrets (অত্যন্ত গুরুত্বপূর্ণ: API Keys সুরক্ষিত রাখতে)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Local trash/database backups (যদি লোকাল টেস্ট করেন)
+trash_bin.json
+trash_bin.txt
+*.sqlite3
+*.db
+
+# IDE & OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
